@@ -1,0 +1,11 @@
+id,region,product,status,revenue,deal_size,date
+1,North America,Enterprise Software,Closed Won,150000,Large,2023-01-15
+2,Europe,Cloud Services,Closed Won,80000,Medium,2023-02-10
+3,Asia Pacific,Hardware,Closed Lost,45000,Medium,2023-02-18
+4,North America,Cloud Services,In Progress,120000,Large,2023-03-05
+5,Europe,Enterprise Software,Closed Won,95000,Medium,2023-03-12
+6,North America,Hardware,Closed Won,30000,Small,2023-03-20
+7,Asia Pacific,Cloud Services,Closed Lost,55000,Medium,2023-04-01
+8,Europe,Hardware,In Progress,40000,Small,2023-04-15
+9,North America,Enterprise Software,Closed Won,210000,Large,2023-05-10
+10,Asia Pacific,Enterprise Software,Closed Won,110000,Large,2023-05-22
